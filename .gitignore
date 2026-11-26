@@ -1,8 +1,8 @@
 build/
-third_party/
-data/
-models/
-results/
+/third_party/
+/data/
+/models/
+/results/
 __pycache__/
 *.pyc
 *.engine
