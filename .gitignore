@@ -1,0 +1,15 @@
+build/
+third_party/
+data/
+models/
+results/
+__pycache__/
+*.pyc
+*.engine
+*.plan
+*.onnx
+*.pth
+*.pt
+*.cache
+.vscode/
+.idea/
